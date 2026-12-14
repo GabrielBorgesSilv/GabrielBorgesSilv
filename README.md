@@ -35,7 +35,7 @@ Busco oportunidades como **Engenheiro ou Desenvolvedor de Software** para constr
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=chainlink&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white)
-
+![AWS](https://img.shields.io/badge/AWS-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white)
 </div>
 
 ---
